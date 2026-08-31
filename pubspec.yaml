@@ -1,0 +1,30 @@
+name: pos_inventario_flutter
+description: Sistema de Punto de Venta e Inventario Multimoneda (USD/VES) en Flutter.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local persistence similar to localStorage
+  shared_preferences: ^2.2.0
+
+  # Formatting numbers, currency and dates
+  intl: ^0.19.0
+  supabase_flutter: ^2.17.1
+  http: ^1.6.0
+  crypto: ^3.0.3
+  pdf: ^3.13.0
+  printing: ^5.15.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  msix: ^3.18.0
+
+flutter:
+  uses-material-design: true
